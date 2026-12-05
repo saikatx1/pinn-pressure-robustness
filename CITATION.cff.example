@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following information."
+title: "Pressure robustness of physics-informed neural networks"
+type: software
+authors:
+  - given-names: "Your given names"
+    family-names: "Your surname"
+version: "1.0.0"
+# Set the author list to the actual software authors before renaming to CITATION.cff.
+# Add the GitHub link after creating the repository.
+# repository-code: "https://github.com/YOUR-USERNAME/pinn-pressure-robustness"
